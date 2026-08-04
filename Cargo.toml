@@ -1,0 +1,8 @@
+[package]
+name = "learning-rust"
+version = "0.1.0"
+authors = ["magnus"]
+edition = "2024"
+
+[dependencies]
+rand = "0.10.1"
